@@ -2,56 +2,61 @@
   "schemaVersion": 2,
   "fxUpdatedAt": null,
   "goldUpdatedAt": null,
-  "globalGoldUpdatedAt": "2026-12-17T08:18:06+00:00",
-  "updatedAt": "2026-12-17T08:18:19.615336+00:00",
-  "checkedAt": "2026-12-17T08:18:19.615336+00:00",
+  "globalGoldUpdatedAt": "2026-12-17T15:19:37+00:00",
+  "updatedAt": "2026-12-17T15:19:43.790056+00:00",
+  "checkedAt": "2026-12-17T15:19:43.790056+00:00",
   "sourceTimeNote": "وقت التحقق منفصل عن وقت السعر؛ الوقت غير المعلن من المصدر يظل غير معلن",
-  "lastUpdateHuman": "2026-12-17 10:18 AM بتوقيت القاهرة",
-  "lastCheckedHuman": "2026-12-17 10:18 AM بتوقيت القاهرة",
-  "provider": "Ta3weem / بنك مصر / مركز المعلومات IDSC",
-  "rateMode": "official",
-  "fxProvider": "Ta3weem / بنك مصر",
+  "lastUpdateHuman": "2026-12-17 05:19 PM بتوقيت القاهرة",
+  "lastCheckedHuman": "2026-12-17 05:19 PM بتوقيت القاهرة",
+  "provider": "أسعار مختلطة: مصدر محلي + مرجع عالمي",
+  "rateMode": "mixed",
+  "fxProvider": "Global FX (مرجعي يومي)",
   "goldProvider": "Ta3weem / مركز المعلومات IDSC",
   "currencies": {
     "USD": {
       "code": "USD",
       "name": "دولار أمريكي",
-      "buy": 54.19,
-      "sell": 54.29,
-      "chg": "0.074%",
-      "bank": "بنك مصر (مباشر تعويم)"
+      "buy": null,
+      "sell": 54.2,
+      "chg": null,
+      "bank": "ExchangeRate-API (مرجع يومي)",
+      "sourceUpdatedAt": null
     },
     "SAR": {
       "code": "SAR",
       "name": "ريال سعودي",
-      "buy": 14.36,
-      "sell": 14.46,
-      "chg": "0.082%",
-      "bank": "بنك مصر (مباشر تعويم)"
+      "buy": null,
+      "sell": 14.45,
+      "chg": null,
+      "bank": "ExchangeRate-API (مرجع يومي)",
+      "sourceUpdatedAt": null
     },
     "EUR": {
       "code": "EUR",
       "name": "يورو أوروبي",
-      "buy": 57.8,
-      "sell": 58.01,
-      "chg": "0.698%",
-      "bank": "بنك مصر (مباشر تعويم)"
+      "buy": null,
+      "sell": 57.97,
+      "chg": null,
+      "bank": "ExchangeRate-API (مرجع يومي)",
+      "sourceUpdatedAt": null
     },
     "AED": {
       "code": "AED",
       "name": "درهم إماراتي",
-      "buy": 14.74,
-      "sell": 14.78,
-      "chg": "0.076%",
-      "bank": "بنك مصر (مباشر تعويم)"
+      "buy": null,
+      "sell": 14.77,
+      "chg": null,
+      "bank": "ExchangeRate-API (مرجع يومي)",
+      "sourceUpdatedAt": null
     },
     "KWD": {
       "code": "KWD",
       "name": "دينار كويتي",
-      "buy": 172.03,
-      "sell": 175.44,
-      "chg": "0.074%",
-      "bank": "بنك مصر (مباشر تعويم)"
+      "buy": null,
+      "sell": 174.28,
+      "chg": null,
+      "bank": "ExchangeRate-API (مرجع يومي)",
+      "sourceUpdatedAt": null
     }
   },
   "gold": {
@@ -89,6 +94,6 @@
       "source": "مركز المعلومات IDSC / الصاغة",
       "sourceUpdatedAt": null
     },
-    "goldOunceUSD": 3674.88
+    "goldOunceUSD": 3676.12
   }
 }
