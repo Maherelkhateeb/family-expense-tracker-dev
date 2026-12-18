@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "fxUpdatedAt": null,
   "goldUpdatedAt": null,
-  "globalGoldUpdatedAt": "2026-12-18T15:54:39+00:00",
-  "updatedAt": "2026-12-18T15:55:04.488051+00:00",
-  "checkedAt": "2026-12-18T15:55:04.488051+00:00",
+  "globalGoldUpdatedAt": "2026-12-18T20:26:40+00:00",
+  "updatedAt": "2026-12-18T20:27:05.632142+00:00",
+  "checkedAt": "2026-12-18T20:27:05.632142+00:00",
   "sourceTimeNote": "وقت التحقق منفصل عن وقت السعر؛ الوقت غير المعلن من المصدر يظل غير معلن",
-  "lastUpdateHuman": "2026-12-18 05:55 PM بتوقيت القاهرة",
-  "lastCheckedHuman": "2026-12-18 05:55 PM بتوقيت القاهرة",
+  "lastUpdateHuman": "2026-12-18 10:27 PM بتوقيت القاهرة",
+  "lastCheckedHuman": "2026-12-18 10:27 PM بتوقيت القاهرة",
   "provider": "Ta3weem / بنك مصر / مركز المعلومات IDSC",
   "rateMode": "official",
   "fxProvider": "Ta3weem / بنك مصر",
@@ -89,6 +89,6 @@
       "source": "مركز المعلومات IDSC / الصاغة",
       "sourceUpdatedAt": null
     },
-    "goldOunceUSD": 3630.96
+    "goldOunceUSD": 3654.71
   }
 }
